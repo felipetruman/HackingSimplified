@@ -6,7 +6,7 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "~38.0.8",
+    "expo": "~48.0.0",
     "expo-constants": "~9.1.1",
     "expo-notifications": "~0.3.3",
     "expo-permissions": "~9.0.1",
@@ -15,16 +15,16 @@
     "expo-updates": "~0.2.10",
     "react": "~16.11.0",
     "react-dom": "~16.11.0",
-    "react-native": "~0.62.2",
+    "react-native": "~0.86.0",
     "react-native-gesture-handler": "~1.6.1",
-    "react-native-reanimated": "~1.9.0",
+    "react-native-reanimated": "~2.10.0",
     "react-native-screens": "~2.9.0",
     "react-native-unimodules": "~0.10.1",
     "react-native-web": "~0.11.7",
     "unimodules-constants-interface": "5.2.1"
   },
   "devDependencies": {
-    "@babel/core": "^7.8.6",
+    "@babel/core": "^7.29.6",
     "babel-jest": "~25.2.6",
     "babel-preset-expo": "~8.1.0",
     "jest": "~25.2.6",
